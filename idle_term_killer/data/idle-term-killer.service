@@ -1,0 +1,12 @@
+[Unit]
+Description=Idle Terminal Shell Killer
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/idle-term-killer --daemon
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target

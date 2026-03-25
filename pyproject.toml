@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "idle-term-killer"
+version = "0.2.0"
+description = "Kill idle terminal shells after a configurable period of inactivity"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = ["psutil>=5.9"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: X11 Applications",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Desktop Environment",
+    "Topic :: System :: Systems Administration",
+    "Topic :: Utilities",
+]
+
+[project.urls]
+Homepage = "https://github.com/t0mk/idle-term-killer"
+Repository = "https://github.com/t0mk/idle-term-killer"
+Issues = "https://github.com/t0mk/idle-term-killer/issues"
+
+[project.scripts]
+idle-term-killer = "idle_term_killer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["idle_term_killer*"]
+
+[tool.setuptools.package-data]
+idle_term_killer = ["data/*"]
