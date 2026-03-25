@@ -1,3 +1,5 @@
+I often open a terminal to run a one-off command, and then switch to other context, forgetting about the term window. I then end up with 15 unneeded terminal windows, which only take space in taskbar and occupy desktop workspace area. This tool should tidy those unused term windows automatically.
+
 # idle-term-killer
 
 Kills terminal shell tabs that have been idle for too long.
